@@ -1,3 +1,8 @@
+### How do I get started?
+You need a Windows PC with an Android emulator. Then follow the somewhat quick start: https://github.com/HughJeffner/FFRK-LabMem#somewhat-quick-start
+
+***
+
 ### I can't connect to the emulator with Adb
 If you successfully enabled USB debugging in the developer mode settings, try using the different ports in the drop-down box in the Adb settings.  If none of those work then you can manually type in the port.  For example, newer versions of Nox might use port 62025.  Also, restarting the emulator may help.
 
