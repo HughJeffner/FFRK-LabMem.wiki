@@ -1,0 +1,26 @@
+### I can't connect to the emulator with Adb
+If you successfully enabled USB debugging in the developer mode settings, try using the different ports in the drop-down box in the Adb settings.  If none of those work then you can manually type in the port.  For example, newer versions of Nox might use port 62025.  Also, restarting the emulator may help.
+
+***
+
+### FFRK loads but nothing is happening when I enter a lab
+Make sure you entered the proxy settings in Android, or alternatively enable `Auto-configure device system proxy settings via Adb`
+
+***
+
+### I get "Starting on Floor 1" message but then nothing happens
+If you can see the screen being tapped but it is in an obviously wrong location then check if your emulator screen resolution is in 'Tablet' mode (for example 1280 x 720) and change it to 'Phone' mode (720 x 1280)
+
+***
+
+### I keep getting certificate mismatch errors
+Make sure you retain the `rootCert.pfx` file in the bot directory.  It contains the certificate to be installed in Android and its matching private key.  Removing this file will cause it to be re-generated with new values.  If you get the warning but FFRK seems to load fine, then you might have a duplicate certificate installed.  To remedy this, go into Android security settings and "Clear all credentials" and start the certificate install process over again.
+
+***
+
+### I get a security or virus warning after downloading
+When downloading and running the released binaries it's possible you may get a warning from windows defender or other antivirus.  I think this may be from two issues: 
+1. Neither the installer or binary exe is code-signed 
+2. All of the .dll dependencies have been merged into the .exe file
+
+All I can do is assure you that the provided binaries were compiled directly from the tagged source
