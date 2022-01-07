@@ -42,3 +42,8 @@ All I can do is assure you that the provided binaries were compiled directly fro
 This is just a convenience feature that currently does one of 2 things:
 1. Tries to start the bot going if enabled in the middle of a lab.  It does this by clicking the 'show inventory' button and back to trigger a web request through the proxy
 2. Tries to start the bot going if enabled on the 'won battle' screen.  It does this by clicking the 'skip' button and finishing the battle, triggering a web request through the proxy
+
+***
+
+### Can Labmem show me what drops are perfect passives?
+This is not possible at this time, but you can right click HE on the stats screen to mark it manually
