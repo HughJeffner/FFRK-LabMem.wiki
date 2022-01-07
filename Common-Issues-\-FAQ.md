@@ -24,8 +24,21 @@ Make sure you retain the `rootCert.pfx` file in the bot directory.  It contains 
 ***
 
 ### I get a security or virus warning after downloading
+When installing on Windows 8.1 or 10 with Windows SmartScreen enabled, you may see a message indicating that the installer is not recognized by Windows.
+
+LabMem is not “signed” by Microsoft. This message doesn’t mean anything is wrong; rather, it indicates that LabMem is not part of Microsoft’s paid program to validate Windows applications.
+
+By selecting `More info`, you will be able to select `Run anyway` to continue the installation.
+
 When downloading and running the released binaries it's possible you may get a warning from windows defender or other antivirus.  I think this may be from two issues: 
 1. Neither the installer or binary exe is code-signed 
 2. All of the .dll dependencies have been merged into the .exe file
 
 All I can do is assure you that the provided binaries were compiled directly from the tagged source
+
+***
+
+### What exactly does auto-start do anyway?
+This is just a convenience feature that currently does one of 2 things:
+1. Tries to start the bot going if enabled in the middle of a lab.  It does this by clicking the 'show inventory' button and back to trigger a web request through the proxy
+2. Tries to start the bot going if enabled on the 'won battle' screen.  It does this by clicking the 'skip' button and finishing the battle, triggering a web request through the proxy
