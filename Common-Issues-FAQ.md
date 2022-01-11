@@ -47,3 +47,10 @@ This is just a convenience feature that currently does one of 2 things:
 
 ### Can Labmem show me what drops are perfect passives?
 This is not possible at this time, but you can right click HE on the stats screen to mark it manually
+
+***
+
+### I got into a fight with one of the enemies in the block list, what gives?
+There's two ways this can happen:
+1. Forced battle from exploration paintings, there is no way to tell until you open them
+2. Three combatant paintings on the block list, one is randomly chosen
