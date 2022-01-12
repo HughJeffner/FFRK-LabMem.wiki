@@ -6,6 +6,8 @@ You need a Windows PC with an Android emulator. Then follow the somewhat quick s
 ### I can't connect to the emulator with Adb
 If you successfully enabled USB debugging in the developer mode settings, try using the different ports in the drop-down box in the Adb settings.  If none of those work then you can manually type in the port.  For example, newer versions of Nox might use port 62025.  Also, restarting the emulator may help.
 
+Also, make sure only 1 instance of an emulator is running and no other android devices connected via USB.  Opening task manager and killing `adb.exe` can help clear other connections.
+
 ***
 
 ### FFRK loads but nothing is happening when I enter a lab
@@ -20,6 +22,8 @@ If you can see the screen being tapped but it is in an obviously wrong location 
 
 ### I keep getting certificate mismatch errors
 Make sure you retain the `rootCert.pfx` file in the bot directory.  It contains the certificate to be installed in Android and its matching private key.  Removing this file will cause it to be re-generated with new values.  If you get the warning but FFRK seems to load fine, then you might have a duplicate certificate installed.  To remedy this, go into Android security settings and "Clear all credentials" and start the certificate install process over again.
+
+Also, make sure only 1 instance of an emulator is running and no other android devices connected via USB.  Opening task manager and killing `adb.exe` can help clear other connections.
 
 ***
 
