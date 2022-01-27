@@ -69,3 +69,8 @@ This is not possible at this time, but you can right click HE on the stats scree
 There's two ways this can happen:
 1. Forced battle from exploration paintings, there is no way to tell until you open them
 2. Three combatant paintings on the block list, one is randomly chosen
+
+***
+
+### Minicap frame capture is not working on Nox
+See [#156](https://github.com/HughJeffner/FFRK-LabMem/issues/156#issue-1116281980)
