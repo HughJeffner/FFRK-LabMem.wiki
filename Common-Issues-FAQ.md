@@ -10,9 +10,10 @@ LabMem is not “signed” by Microsoft. This message doesn’t mean anything is
 
 By selecting `More info`, you will be able to select `Run anyway` to continue the installation.
 
-When downloading and running the released binaries it's possible you may get a warning from windows defender or other antivirus.  I think this may be from two issues: 
+When downloading and running the released binaries it's possible you may get a warning from windows defender or other antivirus.  I think this may be a combination of multiple issues: 
 1. Neither the installer or binary exe is code-signed 
 2. All of the .dll dependencies have been merged into the .exe file
+3. Downloaded file has the "mark of the web"
 
 All I can do is assure you that the provided binaries were compiled directly from the tagged source
 
